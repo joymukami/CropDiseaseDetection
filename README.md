@@ -1,4 +1,4 @@
-# 🌱 Crop Disease Detection System
+# Crop Disease Detection System
 
 A deep learning web application that classifies crop images as **healthy** or **unhealthy**. Users upload a photo of a crop, fruit or leaf and instantly receive a prediction with a confidence score. The app also detects and rejects images that are not crops, plants, or fruits.
 
